@@ -1,0 +1,28 @@
+[project]
+name = "learning-agentic-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rohan Kadam", email = "rohan.kadam@mindbowser.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.4.4",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.4.0",
+    "langchain-groq>=1.1.3",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+learning-agentic-ai = "learning_agentic_ai:main"
+chat = "learning_agentic_ai.chat:basic"
+chat-tools = "learning_agentic_ai.chat:tools"
+simple = "learning_agentic_ai.simple:main"
+movie = "learning_agentic_ai.movie:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
